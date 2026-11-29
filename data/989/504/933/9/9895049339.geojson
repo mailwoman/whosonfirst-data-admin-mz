@@ -9,6 +9,19 @@
     "geom:bbox":"40.51763,-10.78619,40.51763,-10.78619",
     "geom:latitude":-10.78619,
     "geom:longitude":40.51763,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"1029247",
+    "gn:asciiname":"Casa do Colono",
+    "gn:country_code":"MZ",
+    "gn:dem":11,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12104711,
+    "gn:latitude":-10.78619,
+    "gn:longitude":40.51763,
+    "gn:modification_date":"2019-11-23",
+    "gn:name":"Casa do Colono",
+    "gn:timezone":"Africa/Maputo",
     "iso:country":"MZ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091701223 (Palma), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12104711: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12104711"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895049339,
-    "wof:lastmodified":1795735143,
+    "wof:lastmodified":1795932952,
     "wof:name":"Casa do Colono",
     "wof:parent_id":1091701223,
     "wof:placetype":"locality",

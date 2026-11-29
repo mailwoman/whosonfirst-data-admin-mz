@@ -9,6 +9,19 @@
     "geom:bbox":"36.26329,-12.56658,36.26329,-12.56658",
     "geom:latitude":-12.56658,
     "geom:longitude":36.26329,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"9252721",
+    "gn:asciiname":"Mataca",
+    "gn:country_code":"MZ",
+    "gn:dem":764,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12495369,
+    "gn:latitude":-12.56658,
+    "gn:longitude":36.26329,
+    "gn:modification_date":"2022-10-21",
+    "gn:name":"Mataca",
+    "gn:timezone":"Africa/Maputo",
     "iso:country":"MZ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091699465 (Mavago), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12495369: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12495369"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895049342,
-    "wof:lastmodified":1795735143,
+    "wof:lastmodified":1795932952,
     "wof:name":"Mataca",
     "wof:parent_id":1091699465,
     "wof:placetype":"locality",

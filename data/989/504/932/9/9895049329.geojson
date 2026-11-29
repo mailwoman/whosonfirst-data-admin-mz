@@ -9,6 +9,18 @@
     "geom:bbox":"35.43447,-21.72173,35.43447,-21.72173",
     "geom:latitude":-21.72173,
     "geom:longitude":35.43447,
+    "gn:admin1_code":"03",
+    "gn:asciiname":"Indigo Bay Lodge",
+    "gn:country_code":"MZ",
+    "gn:dem":17,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11695764,
+    "gn:latitude":-21.72173,
+    "gn:longitude":35.43447,
+    "gn:modification_date":"2017-09-19",
+    "gn:name":"Indigo Bay Lodge",
+    "gn:timezone":"Africa/Maputo",
     "iso:country":"MZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091698063 (Inhassoro), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11695764: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11695764"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895049329,
-    "wof:lastmodified":1795735143,
+    "wof:lastmodified":1795932952,
     "wof:name":"Indigo Bay Lodge",
     "wof:parent_id":1091698063,
     "wof:placetype":"locality",

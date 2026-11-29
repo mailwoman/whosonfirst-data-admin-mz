@@ -9,6 +9,19 @@
     "geom:bbox":"40.27296,-13.16426,40.27296,-13.16426",
     "geom:latitude":-13.16426,
     "geom:longitude":40.27296,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"1039148",
+    "gn:asciiname":"Ntocota",
+    "gn:country_code":"MZ",
+    "gn:dem":142,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13405974,
+    "gn:latitude":-13.16426,
+    "gn:longitude":40.27296,
+    "gn:modification_date":"2025-07-15",
+    "gn:name":"Ntocota",
+    "gn:timezone":"Africa/Maputo",
     "iso:country":"MZ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091699683 (Mecufi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13405974: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13405974"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895049355,
-    "wof:lastmodified":1795735143,
+    "wof:lastmodified":1795932952,
     "wof:name":"Ntocota",
     "wof:parent_id":1091699683,
     "wof:placetype":"locality",

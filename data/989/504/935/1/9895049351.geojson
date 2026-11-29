@@ -9,6 +9,19 @@
     "geom:bbox":"40.38377,-12.99609,40.38377,-12.99609",
     "geom:latitude":-12.99609,
     "geom:longitude":40.38377,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"12041567",
+    "gn:asciiname":"Namuapala",
+    "gn:country_code":"MZ",
+    "gn:dem":5,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":13405914,
+    "gn:latitude":-12.99609,
+    "gn:longitude":40.38377,
+    "gn:modification_date":"2025-07-13",
+    "gn:name":"Namuapala",
+    "gn:timezone":"Africa/Maputo",
     "iso:country":"MZ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091701325 (Pemba), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13405914: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13405914"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895049351,
-    "wof:lastmodified":1795735143,
+    "wof:lastmodified":1795932952,
     "wof:name":"Namuapala",
     "wof:parent_id":1091701325,
     "wof:placetype":"locality",
