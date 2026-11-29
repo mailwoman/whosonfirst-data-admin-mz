@@ -9,6 +9,19 @@
     "geom:bbox":"40.56661,-10.81633,40.56661,-10.81633",
     "geom:latitude":-10.81633,
     "geom:longitude":40.56661,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"1029247",
+    "gn:asciiname":"Salama",
+    "gn:country_code":"MZ",
+    "gn:dem":10,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12104708,
+    "gn:latitude":-10.81633,
+    "gn:longitude":40.56661,
+    "gn:modification_date":"2019-11-23",
+    "gn:name":"Salama",
+    "gn:timezone":"Africa/Maputo",
     "iso:country":"MZ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091701223 (Palma), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12104708: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12104708"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895049338,
-    "wof:lastmodified":1795735143,
+    "wof:lastmodified":1795932952,
     "wof:name":"Salama",
     "wof:parent_id":1091701223,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"40.08331,-13.14044,40.08331,-13.14044",
     "geom:latitude":-13.14044,
     "geom:longitude":40.08331,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"7909876",
+    "gn:asciiname":"Ntutupue",
+    "gn:country_code":"MZ",
+    "gn:dem":306,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12750436,
+    "gn:latitude":-13.14044,
+    "gn:longitude":40.08331,
+    "gn:modification_date":"2024-04-14",
+    "gn:name":"Ntutupue",
+    "gn:timezone":"Africa/Maputo",
     "iso:country":"MZ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091696241 (Ancuabe), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12750436: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12750436"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895049350,
-    "wof:lastmodified":1795735143,
+    "wof:lastmodified":1795932952,
     "wof:name":"Ntutupue",
     "wof:parent_id":1091696241,
     "wof:placetype":"locality",

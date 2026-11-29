@@ -9,7 +9,20 @@
     "geom:bbox":"32.94287,-24.41703,32.94287,-24.41703",
     "geom:latitude":-24.41703,
     "geom:longitude":32.94287,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"9252728",
+    "gn:asciiname":"Canicado",
+    "gn:country_code":"MZ",
+    "gn:dem":27,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12718694,
+    "gn:latitude":-24.41703,
+    "gn:longitude":32.94287,
+    "gn:modification_date":"2024-01-18",
+    "gn:name":"Cani\u00e7ado",
     "gn:population":6608,
+    "gn:timezone":"Africa/Maputo",
     "iso:country":"MZ",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 1091697721 (Guija), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12718694: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12718694"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895049344,
-    "wof:lastmodified":1795735143,
+    "wof:lastmodified":1795932952,
     "wof:name":"Cani\u00e7ado",
     "wof:parent_id":1091697721,
     "wof:placetype":"locality",

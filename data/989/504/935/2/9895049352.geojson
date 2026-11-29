@@ -9,6 +9,19 @@
     "geom:bbox":"40.02964,-11.5104,40.02964,-11.5104",
     "geom:latitude":-11.5104,
     "geom:longitude":40.02964,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"1037368",
+    "gn:asciiname":"Oasse",
+    "gn:country_code":"MZ",
+    "gn:dem":158,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13405922,
+    "gn:latitude":-11.5104,
+    "gn:longitude":40.02964,
+    "gn:modification_date":"2025-07-13",
+    "gn:name":"Oasse",
+    "gn:timezone":"Africa/Maputo",
     "iso:country":"MZ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091700013 (Mocimboa da Praia), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13405922: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13405922"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895049352,
-    "wof:lastmodified":1795735143,
+    "wof:lastmodified":1795932952,
     "wof:name":"Oasse",
     "wof:parent_id":1091700013,
     "wof:placetype":"locality",

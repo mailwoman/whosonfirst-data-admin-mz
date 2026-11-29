@@ -9,7 +9,20 @@
     "geom:bbox":"33.25844,-24.68941,33.25844,-24.68941",
     "geom:latitude":-24.68941,
     "geom:longitude":33.25844,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"7874104",
+    "gn:asciiname":"Xilembene",
+    "gn:country_code":"MZ",
+    "gn:dem":9,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12718700,
+    "gn:latitude":-24.68941,
+    "gn:longitude":33.25844,
+    "gn:modification_date":"2024-01-18",
+    "gn:name":"Xilembene",
     "gn:population":23742,
+    "gn:timezone":"Africa/Maputo",
     "iso:country":"MZ",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 1091696849 (Chokwe), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12718700: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12718700"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895049348,
-    "wof:lastmodified":1795735143,
+    "wof:lastmodified":1795932952,
     "wof:name":"Xilembene",
     "wof:parent_id":1091696849,
     "wof:placetype":"locality",

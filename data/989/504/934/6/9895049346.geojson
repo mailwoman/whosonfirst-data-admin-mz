@@ -9,7 +9,20 @@
     "geom:bbox":"33.08226,-18.99161,33.08226,-18.99161",
     "geom:latitude":-18.99161,
     "geom:longitude":33.08226,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"1040948",
+    "gn:asciiname":"Messica",
+    "gn:country_code":"MZ",
+    "gn:dem":639,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12718697,
+    "gn:latitude":-18.99161,
+    "gn:longitude":33.08226,
+    "gn:modification_date":"2024-01-18",
+    "gn:name":"Messica",
     "gn:population":15907,
+    "gn:timezone":"Africa/Maputo",
     "iso:country":"MZ",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 1091699043 (Manica), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12718697: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12718697"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895049346,
-    "wof:lastmodified":1795735143,
+    "wof:lastmodified":1795932952,
     "wof:name":"Messica",
     "wof:parent_id":1091699043,
     "wof:placetype":"locality",

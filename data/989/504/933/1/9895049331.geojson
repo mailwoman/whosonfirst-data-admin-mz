@@ -9,6 +9,19 @@
     "geom:bbox":"34.59844,-19.49876,34.59844,-19.49876",
     "geom:latitude":-19.49876,
     "geom:longitude":34.59844,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"7873986",
+    "gn:asciiname":"Mutua",
+    "gn:country_code":"MZ",
+    "gn:dem":20,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12041950,
+    "gn:latitude":-19.49876,
+    "gn:longitude":34.59844,
+    "gn:modification_date":"2019-05-04",
+    "gn:name":"Mutua",
+    "gn:timezone":"Africa/Maputo",
     "iso:country":"MZ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091697411 (Dondo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12041950: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12041950"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895049331,
-    "wof:lastmodified":1795735143,
+    "wof:lastmodified":1795932952,
     "wof:name":"Mutua",
     "wof:parent_id":1091697411,
     "wof:placetype":"locality",

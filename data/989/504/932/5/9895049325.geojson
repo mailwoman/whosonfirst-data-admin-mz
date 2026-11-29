@@ -9,6 +9,19 @@
     "geom:bbox":"34.22394,-19.15626,34.22394,-19.15626",
     "geom:latitude":-19.15626,
     "geom:longitude":34.22394,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"7873984",
+    "gn:asciiname":"Amerim",
+    "gn:country_code":"MZ",
+    "gn:dem":58,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":1097182,
+    "gn:latitude":-19.15626,
+    "gn:longitude":34.22394,
+    "gn:modification_date":"2019-04-25",
+    "gn:name":"Amerim",
+    "gn:timezone":"Africa/Maputo",
     "iso:country":"MZ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091701119 (Nhamatanda), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 1097182: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/1097182"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895049325,
-    "wof:lastmodified":1795735143,
+    "wof:lastmodified":1795932952,
     "wof:name":"Amerim",
     "wof:parent_id":1091701119,
     "wof:placetype":"locality",
